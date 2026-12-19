@@ -1,4 +1,10 @@
-class Solution {
+public class MissingNumber {
+    public static void main(String[] args) {
+        MissingNumber demo = new MissingNumber();
+        System.out.println(demo.missingNumber(new int[]{3, 1, 2}));
+        System.out.println(demo.missingNumber(new int[]{0, 1}));
+    }
+
     public int missingNumber(int[] arr) {
         int i = 0;
         int n = arr.length;
@@ -14,8 +20,8 @@ class Solution {
         }
         for(int ind = 0; ind < arr.length;ind++)
         {
-            if(arr[ind] != ind +1){
-                return ind +1;
+            if(arr[ind] != ind){
+                return ind;
             }
         }
         return arr.length;
